@@ -93,8 +93,8 @@ Covered species (14 total) defined in `class_indices.json`:
 
 ### 2. Clone & Install Dependencies
 ```bash
-git clone https://github.com/PranavGitJeyan/plant-disease-detection-CNN-.git
-cd plant-disease-detection-CNN-
+git clone https://github.com/PranavGitJeyan/plant-disease-classification.git
+cd plant-disease-classification
 pip install -r requirements.txt
 ```
 
