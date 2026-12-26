@@ -1,4 +1,8 @@
-# 🌿 PhytoGuard AI — Plant Disease Detection & Precision Agro-Suite
+# PhytoGuard | Plant disease classification with MobileNetV2
+
+**186 of 190 images classified correctly** across 38 classes in the [saved evaluation](classification_report.txt). The macro F1 score was 0.9788. This small evaluation leaves uncertainty about performance on field photos, especially with unusual lighting or backgrounds.
+
+Follow the experiment through [preprocessing](preprocess.py), [transfer learning](train.py) and [evaluation](generate_confusion_matrix.py). To explore a prediction, run the Streamlit app using the setup below and upload the [corn rust example](sample_corn_rust.jpg). Compare the predicted class with the [confusion matrix](confusion_matrix.jpg) to see which labels the model confuses.
 
 A deep learning–powered plant pathology diagnostic and agronomic decision-support application built with **TensorFlow / Keras (MobileNetV2)**, **OpenCV**, and **Streamlit**. The system classifies **38 crop–disease categories across 14 plant species**, quantifies foliar lesion severity via HSV color segmentation, and delivers integrated treatment and microclimate spray advisories.
 
